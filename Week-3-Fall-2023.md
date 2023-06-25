@@ -1,5 +1,5 @@
 ## Assignment
-Prepare final project idea presentation (3 mins). Don't create a deck but document your process in writings. 
+Prepare final project idea presentation(3 mins). Don't create a deck but document your process in writings. 
 
 * Thought starters
   * Your inspiration, favorite artists, arts
