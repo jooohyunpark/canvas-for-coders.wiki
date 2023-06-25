@@ -1,5 +1,5 @@
 ## Assignment
-Prepare final project idea presentation. Don't create a deck but document your process in writings.
+Prepare final project idea presentation. Don't create a deck but document your process in writings. For the final project, you will use three.js to build a web 3D page as an aesthetic exploration.
 
 
 ## Submit here 
