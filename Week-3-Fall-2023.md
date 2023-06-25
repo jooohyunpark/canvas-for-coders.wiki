@@ -1,7 +1,7 @@
 ## Assignment
 Prepare final project idea presentation. Don't create a deck but document your process in writings. 
 
-### Final Project
+#### Final Project
 Create your art using three.js. Use your creativity and imagination to explore aesthetics on a web 3D space.
 
 
