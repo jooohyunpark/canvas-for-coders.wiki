@@ -3,7 +3,7 @@ Explore projects built with [three.js](https://threejs.org/). Be prepared to pre
 
 
 ## Assignment Submission 
-- Please add your name/link here in this format, using the edit button above:
+Please add your name/link here in below format, using the edit button above:
 - [Name](https://github.com/jooohyunpark/itp-canvas-for-coders)
 
 
