@@ -1,4 +1,4 @@
-# Assignment
+## Assignment
 Explore projects built with [three.js](https://threejs.org/). Be prepared to present your favorite. Why it's cool? What makes it intriguing?
 
 
