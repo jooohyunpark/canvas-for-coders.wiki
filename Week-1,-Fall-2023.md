@@ -1,5 +1,5 @@
 ## Assignment
-Explore projects built with [three.js](https://threejs.org/). Be prepared to present your favorite. Why it's cool? What makes it intriguing?
+Explore projects built with [three.js](https://threejs.org/). Be prepared to present your favorite. Why it's cool? What makes it intriguing Some useful links below.
 
 - [Chrome experiments](https://experiments.withgoogle.com/)
 - [Three.js examples](https://threejs.org/examples/#webgl_animation_keyframes)
