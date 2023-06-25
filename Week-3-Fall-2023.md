@@ -1,8 +1,13 @@
 ## Assignment
 Prepare final project idea presentation. Don't create a deck but document your process in writings. 
 
+* Thought starters
+  * Your inspiration, favorite artists, arts
+  * What can you do within web 3D space?
+  * How can you utilize three.js in your existing projects?
+
 #### Final Project
-Create your art using three.js. Use your creativity and imagination to explore aesthetics on a web 3D space.
+Create your art using three.js. Use your creativity and imagination to explore aesthetics.
 
 
 ## Submit here 
