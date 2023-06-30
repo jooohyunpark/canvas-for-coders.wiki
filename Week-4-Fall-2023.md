@@ -1,5 +1,5 @@
 ## Assignment
-Create your scene using 3D models and primitives.
+Create your scene with animating objects. 
 
 
 ## Submit here 
