@@ -3,9 +3,10 @@ Prepare final project idea presentation (3 mins). Don't create a deck but docume
 
 * Thought starters
   * Your inspiration, favorite artists, arts
-  * What can you do within web 3D space?
+  * What can you do in web 3D space?
   * How can you utilize three.js in your existing projects?
-  * Read weekly course topics and know what you'll learn in the remaining class
+  * Review what you have learned
+  * Read [weekly topics](https://github.com/jooohyunpark/itp-canvas-for-coders/tree/main#weekly-topics) and know what you'll learn in the remaining class
 
 
 #### Final Project
