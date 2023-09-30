@@ -1,5 +1,5 @@
 ## Assignment
-Create your scene using 3D models and primitives.
+Create your scene using 3D models and audios.
 
 
 ## Submit here 
