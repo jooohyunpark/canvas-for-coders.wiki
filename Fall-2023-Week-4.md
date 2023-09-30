@@ -1,5 +1,5 @@
 ## Assignment
-Create your scene with animating objects. 
+Start building your final project using what we have learned: lights, controls, custom materials, objects, and animations. 
 
 
 ## Submit here 
