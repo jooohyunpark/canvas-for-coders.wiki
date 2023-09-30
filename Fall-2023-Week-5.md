@@ -1,5 +1,5 @@
 ## Assignment
-Create a scene using 3D models and audios.
+Develop your project using 3D models and audios.
 
 
 ## Submit here 
