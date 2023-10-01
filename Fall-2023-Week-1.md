@@ -1,5 +1,5 @@
 ## Assignment
-Explore projects made with [three.js](https://threejs.org/). Be prepared to present your favorite. Why it's cool? What makes it intriguing Some useful links below.
+Explore projects made with [three.js](https://threejs.org/). Be prepared to present your favorite. Why it's cool? What makes it intriguing? Some useful links below.
 
 - [Chrome experiments](https://experiments.withgoogle.com/)
 - [awwwards.com](https://awwwards.com/)
