@@ -1,6 +1,6 @@
 ## Assignment
 1. Read [three.js fundamentals](https://threejs.org/manual/#en/fundamentals).
-2. Test our [week 1 codebase](https://github.com/jooohyunpark/itp-canvas-for-coders/tree/main/week1).
+2. Test out [week 1 codebase](https://github.com/jooohyunpark/itp-canvas-for-coders/tree/main/week1).
 3. Explore projects created with [three.js](https://threejs.org/). Be prepared to present your favorite. Explain why it impresses you and what specific aesthetics or narratives make it captivating. Some useful links below.
 
 - [Chrome experiments](https://experiments.withgoogle.com/)
