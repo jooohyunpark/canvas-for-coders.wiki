@@ -7,7 +7,7 @@
 - [awwwards.com](https://awwwards.com/)
 - [Three.js examples](https://threejs.org/examples/#webgl_animation_keyframes)
 - [React-three-fiber examples](https://docs.pmnd.rs/react-three-fiber/getting-started/examples)
-- [Projects built with three.js](https://github.com/jooohyunpark/itp-canvas-for-coders/tree/main/week1#projects-built-with-threejs)
+- [Projects built with web 3D](https://github.com/jooohyunpark/itp-canvas-for-coders/tree/main/week1#projects-built-with-web-3d)
 
 ## Submit here 
 Add your blog posts or links here in below format, using the edit button above:
