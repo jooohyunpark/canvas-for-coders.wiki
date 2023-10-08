@@ -1,5 +1,7 @@
 ## Assignment
-Explore projects made with [three.js](https://threejs.org/). Be prepared to present your favorite. Why it's cool? What makes it intriguing? Some useful links below.
+1. Read [three.js fundamentals](https://threejs.org/manual/#en/fundamentals).
+2. Try running [week 1 codebase](https://github.com/jooohyunpark/itp-canvas-for-coders/tree/main/week1).
+3. Explore projects made with [three.js](https://threejs.org/). Be prepared to present your favorite. Why it's cool? What makes it intriguing? Some useful links below.
 
 - [Chrome experiments](https://experiments.withgoogle.com/)
 - [awwwards.com](https://awwwards.com/)
