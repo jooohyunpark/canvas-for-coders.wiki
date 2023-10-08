@@ -1,5 +1,5 @@
 ## Assignment
-Create your own scene from the week2/assignment template. Play with what we have learned: camera, fog, lights, and controls.
+Create your own scene from the week2 codebase. Play with what we have learned: camera, fog, lights, and controls.
 
 
 ## Submit here 
