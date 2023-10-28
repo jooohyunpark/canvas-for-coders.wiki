@@ -1,1 +1,0 @@
-* [Week 1](https://nyu.zoom.us/rec/share/MsF6aNtxvbd8wLta-o9FmipkSEUU5jxAfUVyOuuSTI7xrMwQnkdvSI-CKLh34j3t.rJRBZ4g5Q7bYM7M-)
