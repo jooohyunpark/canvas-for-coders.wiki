@@ -1,1 +1,1 @@
--[Week1](https://nyu.zoom.us/rec/share/87EvxcMe22BvgXBBEC3yXFSr31ln1jGQ_jQJvp6AAWG1n6g4TIW6_Kc0MgwK3TkJ.EgoABHBX4Npjq49E)
+- [Week1](https://nyu.zoom.us/rec/share/87EvxcMe22BvgXBBEC3yXFSr31ln1jGQ_jQJvp6AAWG1n6g4TIW6_Kc0MgwK3TkJ.EgoABHBX4Npjq49E)
