@@ -14,6 +14,7 @@
 Add your blog posts or links here in below format, using the edit button above:
 - [Name](https://github.com/jooohyunpark/itp-canvas-for-coders)
 - [JD Calvelli](https://bruno-simon.com)
+- [Athena](https://www.notion.so/athenazhou/Week-1-cf75ab29bbc749a4972b9a6d5627daa8?pvs=4)
 
 
 ## Questions
