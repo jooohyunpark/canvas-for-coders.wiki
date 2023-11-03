@@ -1,5 +1,5 @@
 ## Assignment
-Develop your final project and be prepared to present it. (5 mins PT + 3 mins QA/comments)
+Develop your final project and be prepared to present it. (5 mins PT + 3 mins Q&A/comments)
 
 * Walk us through your process.
 * Any supporting materials are encouraged: documentation, inspirations, code, etc.
