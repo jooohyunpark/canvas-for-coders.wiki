@@ -20,7 +20,7 @@ Add your blog posts or links here in below format, using the edit button above:
 - [Erika1](https://pendereckisgarden.pl/en) [Erika2](http://www.dabeiyuzhou.com/#/home)
 - [Ellen](https://www.notion.so/Week-One-157b0065cba74c009a164c8c9657510b?pvs=4)
 - [Daniel](https://rough-buffer-c0b.notion.site/Week-1-b85b7fd7154c493faf872943c63e0c07?pvs=4)
-- [Lily] (https://lilypxyu.notion.site/Week-1-e917106869d248c99aaa923c9a5167dd?pvs=4)
+- [Lily](https://lilypxyu.notion.site/Week-1-e917106869d248c99aaa923c9a5167dd?pvs=4)
 
 
 
