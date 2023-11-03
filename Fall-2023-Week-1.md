@@ -22,7 +22,7 @@ Add your blog posts or links here in below format, using the edit button above:
 - [Daniel](https://rough-buffer-c0b.notion.site/Week-1-b85b7fd7154c493faf872943c63e0c07?pvs=4)
 - [Lily](https://lilypxyu.notion.site/Week-1-e917106869d248c99aaa923c9a5167dd?pvs=4)
 - [Jack](https://experiments.withgoogle.com/ink-space)
-
+- [Neeti](https://neetisivakumar.notion.site/Week-1-018797833e344ee0adb08c1e1b57199c?pvs=4)
 
 
 
