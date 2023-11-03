@@ -1,12 +1,14 @@
 ## Assignment
-Prepare final project idea presentation (3 mins + 2 mins Q&A). Don't create a presentation deck; simply document your process. 
+1. Prepare final project idea presentation (3 mins + 2 mins Q&A). Don't create a presentation deck; simply document your process. 
 
-* Thought starters
-  * Your inspiration, favorite artists, arts
-  * What can you do in web 3D space?
-  * How can you utilize three.js in your existing projects?
-  * Review what you have learned
-  * Read [weekly topics](https://github.com/jooohyunpark/itp-canvas-for-coders/tree/main#weekly-topics) and know what you'll learn in the remaining class
+- Thought starters
+  - Your inspiration, favorite artists, arts
+  - What can you do in web 3D space?
+  - How can you utilize three.js in your existing projects?
+  - Review what you have learned
+  - Read [weekly topics](https://github.com/jooohyunpark/itp-canvas-for-coders/tree/main#weekly-topics) and know what you'll learn in the remaining class
+
+2. Create a repo for your final project and set up your codebase based on class boilerplate. Add a link to it below.
 
 
 #### Final Project
