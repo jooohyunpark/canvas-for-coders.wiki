@@ -8,7 +8,7 @@
   - Review what you have learned
   - Read [weekly topics](https://github.com/jooohyunpark/itp-canvas-for-coders/tree/main#weekly-topics) and know what you'll learn in the remaining class
 
-2. Create a repo for your final project and set up your codebase based on class boilerplate. Add a link to it below.
+2. Create a repository for your final project and set up a codebase based on class boilerplate. Please add a link to it below.
 
 
 #### Final Project
