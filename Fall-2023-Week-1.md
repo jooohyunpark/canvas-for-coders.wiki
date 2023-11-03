@@ -24,6 +24,7 @@ Add your blog posts or links here in below format, using the edit button above:
 - [Jack](https://experiments.withgoogle.com/ink-space)
 - [Neeti](https://neetisivakumar.notion.site/Week-1-018797833e344ee0adb08c1e1b57199c?pvs=4)
 - [Cara](https://pastoral-galliform-f42.notion.site/Week-1-f7fc5e1354d849bea137cef7e9aad3b3)
+- [Ruby](https://rubyqianru.cargo.site/)
 
 
 
