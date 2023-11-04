@@ -15,7 +15,7 @@ Add your blog posts or links here in below format, using the edit button above:
 - [Name](https://github.com/jooohyunpark/itp-canvas-for-coders)
 - [JD Calvelli](https://bruno-simon.com)
 - [Athena](https://www.notion.so/athenazhou/Week-1-cf75ab29bbc749a4972b9a6d5627daa8?pvs=4)
-- [Zongze](https://www.notion.so/zochen/Canvas-for-Coders-07382ec581994965861ee511b7074e13?pvs=4)
+- [Zongze](https://www.notion.so/zochen/Week-1-8e9c69f4f80d4a9798e5bf5b08d84891?pvs=4)
 - [Sim](https://www.notion.so/hafferty/Post-1-Tee-Topor-Inspo-515f2fd5d67340beb9e580788ef352c4?pvs=4)
 - [Erika1](https://pendereckisgarden.pl/en) [Erika2](http://www.dabeiyuzhou.com/#/home)
 - [Ellen](https://www.notion.so/Week-One-157b0065cba74c009a164c8c9657510b?pvs=4)
