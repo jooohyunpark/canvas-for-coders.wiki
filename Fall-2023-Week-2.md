@@ -5,6 +5,7 @@ Build your own scene from the week2 codebase. Experiment with what we have cover
 ## Submit here 
 Add your blog posts or links here in below format, using the edit button above:
 - [Name](https://github.com/jooohyunpark/itp-canvas-for-coders)
+- [Athena](https://www.notion.so/athenazhou/Week-2-ec14e923d2934e81ae29c2a505dca60d?pvs=4)
 
 
 ## Questions
