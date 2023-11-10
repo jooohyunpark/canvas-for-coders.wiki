@@ -10,7 +10,9 @@ Add your blog posts or links here in below format, using the edit button above:
 - [Jack](https://www.instagram.com/p/CzclWZ1sj5E/)
 - [Ruby](https://avaladapp.com/#/community)
 - [John](https://youtu.be/IVLMFzXZH04)
+- [Ellen](https://www.notion.so/Week-2-16a1c4bb2df54138837208b6e4b607e0?pvs=4)
 
 
 ## Questions
 - Add your questions here
+- Why does the ground keeps showing black color, even when I set it to be white?
