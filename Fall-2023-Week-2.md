@@ -9,6 +9,7 @@ Add your blog posts or links here in below format, using the edit button above:
 - [Daniel](https://rough-buffer-c0b.notion.site/Week-2-159f40ae3bf8482e87dba357489b44dd?pvs=4)
 - [Jack](https://www.instagram.com/p/CzclWZ1sj5E/)
 - [Ruby](https://avaladapp.com/#/community)
+- [John](https://youtu.be/IVLMFzXZH04)
 
 
 ## Questions
