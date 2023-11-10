@@ -14,6 +14,7 @@ Add your blog posts or links here in below format, using the edit button above:
 - [Cindy](https://rhetorical-croissant-d02.notion.site/HW-week-2-58bfcdebeaea48be9d39767166150c45?pvs=4)
 - [Lily](https://github.com/LilYuuu/canvas-for-coders/tree/main/week2_lightCameraControls)
 - [Erika](https://github.com/erikaen/Canvas-for-Coders-2023/tree/main/Week%202)
+- [Zongze](https://www.notion.so/zochen/Week-2-e080a4b9ce244099804e671ca9dd4514?pvs=4)
 
 
 ## Questions
