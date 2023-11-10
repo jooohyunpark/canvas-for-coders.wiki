@@ -15,4 +15,4 @@ Add your blog posts or links here in below format, using the edit button above:
 
 ## Questions
 - Add your questions here
-- Why does the ground keeps showing black color, even when I set it to be white?
+- Why does the ground keep showing black color, even when I set it to be white?
