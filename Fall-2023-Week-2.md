@@ -12,6 +12,7 @@ Add your blog posts or links here in below format, using the edit button above:
 - [John](https://youtu.be/IVLMFzXZH04)
 - [Ellen](https://www.notion.so/Week-2-16a1c4bb2df54138837208b6e4b607e0?pvs=4)
 - [Cindy](https://rhetorical-croissant-d02.notion.site/HW-week-2-58bfcdebeaea48be9d39767166150c45?pvs=4)
+- [Lily](https://github.com/LilYuuu/canvas-for-coders/tree/main/week2_lightCameraControls)
 
 
 ## Questions
