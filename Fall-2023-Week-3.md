@@ -5,8 +5,13 @@
   - Your inspiration, favorite artists, arts
   - What can you do in web 3D space?
   - How can you utilize three.js in your existing projects?
+
+- Tips
   - Review what you have learned
   - Read [weekly topics](https://github.com/jooohyunpark/itp-canvas-for-coders/tree/main#weekly-topics) and know what you'll learn in the remaining class
+  - Scope your project. You'll have about 4 weeks. If your idea requires more time, consider using your final project as a prototype. 
+
+
 
 2. Create a repository for your final project and set up a codebase based on class boilerplate. Please add a link to it below.
 
