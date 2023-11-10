@@ -17,6 +17,7 @@ Add your blog posts or links here in below format, using the edit button above:
 - [Zongze](https://www.notion.so/zochen/Week-2-e080a4b9ce244099804e671ca9dd4514?pvs=4)
 - [Sim](https://www.notion.so/hafferty/Post-2-Snowman-Scene-c734204795fa4eeeb644fb3eb548f691?pvs=4)
 - [JD](https://youtu.be/i8jKajtOgZk)
+- [Cara](https://cara-cai.github.io/application-NYC-experience-invitation/)
 
 ## Questions
 - Add your questions here
