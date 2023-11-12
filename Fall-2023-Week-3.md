@@ -7,7 +7,6 @@
   - How can you utilize three.js in your existing projects?
 
 - Tips
-  - Review what you have learned
   - Read [weekly topics](https://github.com/jooohyunpark/itp-canvas-for-coders/tree/main#weekly-topics) and review what you'll learn in the remaining class
   - Scope your project. You'll have about 4 weeks. If your idea requires more time, consider using your final project as a prototype. 
 
