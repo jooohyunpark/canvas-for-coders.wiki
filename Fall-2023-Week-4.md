@@ -1,5 +1,5 @@
 ## Assignment
-Start building your final project using what we have learned: lights, controls, custom materials, objects, and animations. 
+Start building your final project using what we have learned: lights, controls, objects, custom materials, and animations. 
 
 
 ## Submit here 
