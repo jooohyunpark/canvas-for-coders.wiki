@@ -22,6 +22,7 @@ Make your art/prototype using three.js. No other requirements. Use creativity an
 ## Submit here 
 Add your blog posts or links here in below format, using the edit button above:
 - [Athena](https://github.com/az2679/FishLanterns)
+- [JD](https://github.com/jdcalvelli/stroma)
 
 
 ## Questions
