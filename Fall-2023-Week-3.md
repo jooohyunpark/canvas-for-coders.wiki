@@ -28,6 +28,7 @@ Add your blog posts or links here in below format, using the edit button above:
 - [Lily](https://github.com/LilYuuu/canvas-for-coders/tree/main/final)
 - [Cindy](https://rhetorical-croissant-d02.notion.site/Final-project-Cindy-Wang-289d79c8d13e4c84978539482a3d2e5f?pvs=4)
 - [Zongze](https://www.notion.so/zochen/Final-Proposal-08efbb3320db4c98bda4c06a683ce432?pvs=4)
+- [Cara](https://pastoral-galliform-f42.notion.site/Week-3-c5a5d669ed904f079fa99803c3a02c52)
 
 
 ## Questions
