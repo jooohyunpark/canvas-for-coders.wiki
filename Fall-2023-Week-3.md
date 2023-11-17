@@ -27,6 +27,7 @@ Add your blog posts or links here in below format, using the edit button above:
 - [Sim](https://www.notion.so/hafferty/Final-Project-Idea-pixel-space-portfolio-ee230474a1a84836b637ba20a1621441?pvs=4)
 - [Lily](https://github.com/LilYuuu/canvas-for-coders/tree/main/final)
 - [Cindy](https://rhetorical-croissant-d02.notion.site/Final-project-Cindy-Wang-289d79c8d13e4c84978539482a3d2e5f?pvs=4)
+- [Zongze] (https://www.notion.so/zochen/Final-Proposal-08efbb3320db4c98bda4c06a683ce432?pvs=4)
 
 
 ## Questions
