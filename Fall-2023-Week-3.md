@@ -25,6 +25,7 @@ Add your blog posts or links here in below format, using the edit button above:
 - [JD](https://github.com/jdcalvelli/stroma)
 - [Erika](https://github.com/erikaen/Erika_Three.js_Final_2023/tree/main/Codebase)
 - [Sim](https://www.notion.so/hafferty/Final-Project-Idea-pixel-space-portfolio-ee230474a1a84836b637ba20a1621441?pvs=4)
+- [Lily](https://github.com/LilYuuu/canvas-for-coders/tree/main/final)
 
 
 ## Questions
