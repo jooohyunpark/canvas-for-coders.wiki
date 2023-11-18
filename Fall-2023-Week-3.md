@@ -31,6 +31,7 @@ Add your blog posts or links here in below format, using the edit button above:
 - [Cara](https://pastoral-galliform-f42.notion.site/Week-3-c5a5d669ed904f079fa99803c3a02c52)
 - [Neeti](https://neetisivakumar.notion.site/Week-3-bebd629ae3b1488da0a23feda013e688?pvs=4)
 - [Daniel](https://rough-buffer-c0b.notion.site/Week-3-Non-Euclidian-geometry-6684a870c9234459bfea1dade39640ae?pvs=4)
+- [Jack](https://www.instagram.com/p/CzutEVbsFKe/)
 
 ## Questions
 - Add your questions here
