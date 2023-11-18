@@ -43,11 +43,11 @@ Add your blog posts or links here in below format, using the edit button above:
   { presenter: 'Michelle', reviewer: 'Cara' },
   { presenter: 'Daniel', reviewer: 'Athena' },
   { presenter: 'Junqi', reviewer: 'Lily' },
-  { presenter: 'John Domenico', reviewer: 'Jack B.' },
+  { presenter: 'John Domenico', reviewer: 'Jack' },
   { presenter: 'Zongze', reviewer: 'Daniel' },
   { presenter: 'Lily', reviewer: 'Michelle' },
   { presenter: 'Athena', reviewer: 'Cindy' },
-  { presenter: 'Jack B.', reviewer: 'John Domenico' },
+  { presenter: 'Jack', reviewer: 'John Domenico' },
   { presenter: 'Hyunju', reviewer: 'Zongze' },
   { presenter: 'Cindy', reviewer: 'Hyunju' }
 ] 🎉
