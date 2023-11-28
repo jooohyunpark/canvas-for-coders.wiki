@@ -32,8 +32,10 @@ Add your blog posts or links here in below format, using the edit button above:
 - [Neeti](https://neetisivakumar.notion.site/Week-3-bebd629ae3b1488da0a23feda013e688?pvs=4)
 - [Daniel](https://rough-buffer-c0b.notion.site/Week-3-Non-Euclidian-geometry-6684a870c9234459bfea1dade39640ae?pvs=4)
 - [Jack](https://www.instagram.com/p/CzutEVbsFKe/)
+- [Ruby](https://rubyqianru.cargo.site/Web3-0-dApp)
 
-## Questions
+
+## Questions- 
 - Add your questions here
 
 
