@@ -10,6 +10,7 @@ Add your blog posts or links here in below format, using the edit button above:
 - [Sim](https://www.notion.so/hafferty/Final-Project-Idea-low-poly-pixel-space-portfolio-Progress-ee230474a1a84836b637ba20a1621441?pvs=4)
 - [Jack](https://www.instagram.com/p/C0T0SV0LIVQ/)
 - [Athena](https://www.notion.so/athenazhou/Final-Project-868312ebff674c558fe7fce5a9e2db28?pvs=4)
+- [Michelle](https://glitch.com/~species-of-room)
 
 
 ## Questions
