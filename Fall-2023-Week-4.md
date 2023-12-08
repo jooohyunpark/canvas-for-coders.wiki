@@ -11,7 +11,7 @@ Add your blog posts or links here in below format, using the edit button above:
 - [Jack](https://www.instagram.com/p/C0VDl3hM6N1/)
 - [Athena](https://www.notion.so/athenazhou/Final-Project-868312ebff674c558fe7fce5a9e2db28?pvs=4)
 - [Michelle](https://glitch.com/~species-of-room)
-
+- [Neeti](https://neetisivakumar.notion.site/Week-4-58e8ff129bd543379cedb61ff63aab63?pvs=4)
 
 ## Questions
 - Add your questions here
