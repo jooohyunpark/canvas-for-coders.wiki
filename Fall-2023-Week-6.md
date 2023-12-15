@@ -8,3 +8,25 @@ Develop your final project and be prepared to present it. (5 mins PT + 3 mins Q&
 Add your blog posts or links here in below format, using the edit button above:
 - [Name](https://github.com/jooohyunpark/itp-canvas-for-coders)
 - [Daniel](https://dannoblem.github.io/SymbiosisThreeJS/)
+
+
+## Presentation 
+```
+🎉 [
+  { presenter: 'Hyunju', reviewer: 'Ruby' },
+  { presenter: 'John Domenico', reviewer: 'Hyunju' },
+  { presenter: 'Michelle', reviewer: 'Cara' },
+  { presenter: 'Lily', reviewer: 'John Domenico' },
+  { presenter: 'Cara', reviewer: 'Sim' },
+  { presenter: 'Erika', reviewer: 'Michelle' },
+  { presenter: 'Athena', reviewer: 'Zongze' },
+  { presenter: 'Neeti', reviewer: 'Cindy' },
+  { presenter: 'Zongze', reviewer: 'Lily' },
+  { presenter: 'Jack B.', reviewer: 'Erika' },
+  { presenter: 'Sim', reviewer: 'Neeti' },
+  { presenter: 'Junqi', reviewer: 'Jack B.' },
+  { presenter: 'Ruby', reviewer: 'Athena' },
+  { presenter: 'Cindy', reviewer: 'Daniel' },
+  { presenter: 'Daniel', reviewer: 'Junqi' }
+] 🎉
+```
