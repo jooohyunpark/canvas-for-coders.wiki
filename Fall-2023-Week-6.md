@@ -11,6 +11,7 @@ Add your blog posts or links here in below format, using the edit button above:
 - Athena [Deploy](https://fishlanterns.netlify.app/)/[Notion](https://www.notion.so/athenazhou/Final-Project-868312ebff674c558fe7fce5a9e2db28?pvs=4)
 - [Jack](https://www.instagram.com/p/C05FxiGMVu9/)
 - [Cara](https://cara-cai.github.io/Sentimental_Galaxy/)
+- [Sim](https://docs.google.com/presentation/d/1hXyzjEMyV1hf5tOz_pa1LDWYamp_FnB0b_7NRJxZ_no/edit?usp=sharing)
 
 ## Presentation 
 ```
