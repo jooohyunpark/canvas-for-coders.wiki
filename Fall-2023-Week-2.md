@@ -1,5 +1,6 @@
 ## Assignment
-Build your own scene from the week2 codebase. Experiment with what we have covered: camera, fog, lights, and controls.
+1. Start writing statement and developing ideas for the final project.
+2. Build your own scene from the week2 codebase. Experiment with what we have covered: camera, fog, lights, and controls.
 
 
 ## Submit here 
