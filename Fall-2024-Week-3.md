@@ -1,5 +1,5 @@
 ## Assignment
-Prepare for final project idea workshop. You will break into groups to pitch your idea and give feed back to others. Use this session to collaborate with your colleague: share insights, get help on coding, ask questions, etc.
+Prepare for final project idea workshop (second-half). You will break into groups to pitch your idea and give feed back to others. Use this session to collaborate with your colleague: share insights, get help on coding, ask questions, etc.
 
 
 ## Submit here 
