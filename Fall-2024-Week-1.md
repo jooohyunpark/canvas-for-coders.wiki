@@ -1,6 +1,6 @@
 ## Assignment
 1. Read [three.js fundamentals](https://threejs.org/manual/#en/fundamentals).
-2. Start your (Vite) codebase.
+2. Start your (Vite) project.
 3. Explore projects made with three.js. Be prepared to present your favorite. Explain why it impresses you and what aesthetics or narratives make it captivating.
 
 
