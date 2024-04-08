@@ -1,6 +1,6 @@
 ## Assignment
-1. Start writing statement and developing ideas for the final project.
-2. Begin developing your final project. Experiment with what we have covered in class.
+1. Write a statement for the final project and start developing ideas.
+2. Start building scaffold for your final project. Experiment with what we have covered in class.
 
 
 ## Submit here 
