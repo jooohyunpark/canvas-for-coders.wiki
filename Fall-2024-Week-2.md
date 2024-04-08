@@ -1,6 +1,6 @@
 ## Assignment
 1. Start writing statement and developing ideas for the final project.
-2. Start develop your final project. Experiment with what we have covered in the class.
+2. Begin developing your final project. Experiment with what we have covered in class.
 
 
 ## Submit here 
